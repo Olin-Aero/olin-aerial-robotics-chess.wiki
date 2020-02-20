@@ -8,7 +8,9 @@
 7. Press the power button three times in a row to connect it. You'll here one beep, then two beeps. If it does that, it is connected.
 8. Back to the computer, connect the computer to the wireless connection that has Bebop.
 9. Then run the following commands in order:
+
 `roscore`
+
 `roslaunch iarc_main manual_single_drone.launch n:=<number of the drone you want>`
 
 1: Alexa 2: Google 3: Siri 4: Clippy
