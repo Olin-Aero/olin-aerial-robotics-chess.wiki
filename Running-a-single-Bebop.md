@@ -10,6 +10,8 @@
 9. Then run the following commands in order:
 `roscore`
 `roslaunch iarc_main manual_single_drone.launch n:=<number of the drone you want>`
+
 1: Alexa 2: Google 3: Siri 4: Clippy
+
 `rosrun iarc_main bebop_keyboard_multi.py`
 
