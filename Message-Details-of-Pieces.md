@@ -7,4 +7,4 @@
 
 ### Piece
 * String color -- "WHITE" or "BLACK"
-* String type -- "BISHOP", "ROOK", "QUEEN", etc. "NONE" if no piece in that square
+* String type -- "BISHOP", "ROOK", "QUEEN", etc. "None" if no piece in that square
