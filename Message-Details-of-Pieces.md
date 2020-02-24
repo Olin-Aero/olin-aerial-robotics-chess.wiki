@@ -1,0 +1,10 @@
+### SquareMove
+Bool capture -- 0 for simple move, 1 for a capture
+String init_square -- starting square, "B4", "A6", etc.
+String dest_square -- square of destination "B4", "A6", etc.
+Piece init_piece -- starting piece
+Piece dest_piece -- ending piece
+
+### Piece
+String color -- "WHITE" or "BLACK"
+String type -- "BISHOP", "ROOK", "QUEEN". "NONE" if no piece in that square
