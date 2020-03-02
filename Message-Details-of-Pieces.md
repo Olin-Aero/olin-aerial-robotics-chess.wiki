@@ -1,4 +1,4 @@
-### SquareMove
+### MovePiece
 * String init_square -- starting square, "B4", "A6", etc.
 * String dest_square -- square of destination "B4", "A6", etc.
 * Piece init_piece -- starting piece
